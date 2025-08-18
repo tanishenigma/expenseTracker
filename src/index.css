@@ -1,14 +1,22 @@
+@import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Nunito:wght@300;400;600;700;800;900&family=Russo+One&family=Spartan:wght@700;800;900&display=swap");
-
+@layer utilities {
+  .no-spinner::-webkit-inner-spin-button,
+  .no-spinner::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  .no-spinner {
+    -moz-appearance: textfield;
+  }
+}
 body {
   font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
-  margin: 0 32px;
-}
-
-main {
-  max-width: 900px;
-  margin-inline: auto;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
 }
 
 * {
@@ -38,10 +46,6 @@ main {
 
 .amount-column div {
   display: flex;
-}
-
-.amount-column span {
-  margin-right: 6px;
 }
 
 .arrow {
@@ -120,10 +124,6 @@ main {
 }
 
 @media (max-width: 900px) {
-  body {
-    margin-inline: 16px;
-  }
-
   .expense-tracker {
     flex-direction: column;
   }
